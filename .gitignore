@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.env
+.env.local
+.env.*.local
+.vercel
+next-env.d.ts
+*.tsbuildinfo
+
+SETUP.md
+PANDUAN_PENGGUNAAN.md
